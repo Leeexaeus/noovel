@@ -1,0 +1,41 @@
+{
+  "template_version": 1,
+  "story_id": "replace_me",
+  "working_title": "",
+  "goal": {
+    "audience": "喜欢现实锚点强、克味慢渗、制度性余味的读者",
+    "deliverable": "5个版本试写或单篇成稿",
+    "target_quality": "达到愿意署名的质量线"
+  },
+  "inputs": {
+    "characters": [],
+    "creature_or_anomaly_source": "",
+    "length": "约5000字",
+    "era": "上世纪美国海港城",
+    "point_of_view": "第一人称或贴近单视角",
+    "version_count": 5,
+    "commerciality": "中等，优先现实感和氛围"
+  },
+  "creative_targets": {
+    "reality_anchor": "从真实职业、真实机构或真实事务切入",
+    "anomaly_entry": "通过公共系统、基础设施、基金会、保险、广播、管道、住房更新等渠道慢慢渗出",
+    "reveal_policy": "不直呼异常专名，先给征象、后给社会后果、最后留拼图空间",
+    "ending_residue": "结尾保留制度、秩序或公共系统层面的余波",
+    "tone": "现实质感优先，避免为了氛围刻意搭景"
+  },
+  "hard_constraints": [],
+  "variant_batches": {
+    "structure_variants": 3,
+    "opening_variants": 5,
+    "ending_variants": 3
+  },
+  "retrieval_hints": [
+    "海港",
+    "广播",
+    "现实职业",
+    "间接显形"
+  ],
+  "feedback_focus": [
+    "你最希望我优先听取哪类修改意见，后续就重点往这个方向抽象成模式"
+  ]
+}

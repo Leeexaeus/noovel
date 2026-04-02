@@ -1,0 +1,21 @@
+{
+  "manifest_version": 1,
+  "sources": [
+    {
+      "source_id": "seed-cthulhu-writing-notes",
+      "title": "克系创作种子笔记",
+      "rights_status": "user_notes",
+      "source_type": "notes",
+      "tags": [
+        "克系",
+        "海港",
+        "广播",
+        "现实职业",
+        "间接显形"
+      ],
+      "raw_path": "kb/raw/seed_cthulhu_writing_notes.md",
+      "card_path": "kb/cards/seed-cthulhu-writing-notes.json",
+      "chunk_path": "kb/chunks/seed-cthulhu-writing-notes.json"
+    }
+  ]
+}

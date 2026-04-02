@@ -1,0 +1,8 @@
+{
+  "preferred_engine": "qdrant_fastembed",
+  "active_engine": "keyword",
+  "vector_ready": false,
+  "documents_indexed": 2,
+  "last_built_at": "2026-04-02T12:37:07",
+  "reason": "qdrant/fastembed 不可用，已回退关键词检索: No module named 'qdrant_client'"
+}

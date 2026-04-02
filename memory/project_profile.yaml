@@ -1,0 +1,85 @@
+{
+  "profile_version": 1,
+  "profile_name": "project_profile",
+  "project_name": "novel",
+  "project_focus": "cthulhu_style_story_system",
+  "style_defaults": {
+    "current_default_scope": "cthulhu_short_fiction",
+    "preferred_tone": [
+      "现实质感优先",
+      "海岸城市与公共设施渗透",
+      "不直呼异常专名"
+    ],
+    "default_story_shape": [
+      "从现实案件或现实事务切入",
+      "中段通过公共系统、机构或基础设施放大异常",
+      "结尾保留制度层面的余波"
+    ]
+  },
+  "hard_constraints": [
+    "当前项目默认采用克系短篇/中短篇写法",
+    "当前项目默认使用美国背景与美式人名",
+    "默认不直接点出异常生物名称",
+    "默认优先选择报社、公寓、保险行、码头、警局、诊所、旅馆、法院等现实空间",
+    "默认不把商业小说整本原文直接塞进 prompt"
+  ],
+  "soft_preferences": [
+    "优先让异常借广播、雾笛、管道、潮位站、会所、基金会、保险系统等结构出场",
+    "优先从记者、侦探、医生、律师、警探、保险核赔员等职业切入",
+    "优先把怪异放在社会秩序和公共系统里，而不是单点跳脸"
+  ],
+  "output_preferences": {
+    "default_generation_mode": "retrieve_then_generate",
+    "default_context_budget": "small",
+    "default_card_limit": 4,
+    "default_chunk_limit": 2,
+    "default_writeup_language": "zh-CN"
+  },
+  "negative_patterns": [
+    "夸张布景先于人物与事件逻辑",
+    "一开始就揭穿异常来源，导致克味提前泄露",
+    "把参考文本当成复述素材，而不是结构与技巧参考"
+  ],
+  "writing_input_protocol": {
+    "required": [
+      "characters",
+      "creature_or_anomaly_source"
+    ],
+    "optional": [
+      "length",
+      "era",
+      "point_of_view",
+      "version_count",
+      "commerciality"
+    ],
+    "auto_fill_defaults": {
+      "length": "约5000字",
+      "era": "上世纪美国海港城",
+      "point_of_view": "第一人称或贴近单视角",
+      "version_count": 5,
+      "commerciality": "中等，优先现实感和氛围"
+    }
+  },
+  "context_assembly_policy": {
+    "order": [
+      "author_memory",
+      "project_memory",
+      "cards",
+      "chunks"
+    ],
+    "goal": "限制上下文体量，优先召回共性技巧，再补少量原文片段",
+    "avoid": [
+      "整本原文入 prompt",
+      "无来源片段",
+      "超长参考堆叠"
+    ]
+  },
+  "retrieval_policy": {
+    "card_first": true,
+    "chunk_second": true,
+    "default_card_limit": 4,
+    "default_chunk_limit": 2,
+    "preferred_engine": "qdrant_fastembed",
+    "runtime_mode": "auto_with_keyword_fallback"
+  }
+}

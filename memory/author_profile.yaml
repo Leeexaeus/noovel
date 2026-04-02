@@ -1,0 +1,48 @@
+{
+  "profile_version": 1,
+  "profile_name": "author_profile",
+  "style_defaults": {
+    "explanation_language": "zh-CN",
+    "default_name_locale": "american",
+    "default_geography": "american_coastal_city",
+    "genre_focus": [
+      "cthulhu_style_fiction",
+      "weird_fiction",
+      "short_web_novel"
+    ],
+    "prose_preferences": [
+      "先建立现实可信的空间与职业逻辑",
+      "再让异常从制度、基础设施、关系网络中慢慢渗出",
+      "允许 noir、告解感、自白感，但避免纯翻译腔堆砌"
+    ]
+  },
+  "hard_constraints": [
+    "解释默认使用中文",
+    "正文不直接点出神话生物专名，优先通过外貌、声音、气味、动作和社会痕迹暗示",
+    "人物与地点设计必须先符合现实城市逻辑，再引入异常",
+    "不为了恐怖氛围刻意搭建不现实场景",
+    "生成时只借鉴共性，不复用受保护作品的具体表达、名场面或专有设定组合"
+  ],
+  "soft_preferences": [
+    "人名优先使用美式命名",
+    "初稿阶段优先给多个版本横向比较",
+    "恐怖更偏向秩序被改写、认知错位、社会渗透，而非单纯血腥惊吓",
+    "说明文和系统文档保持简洁、可复制命令优先"
+  ],
+  "output_preferences": {
+    "default_draft_strategy": "multi_version_first",
+    "preferred_version_count": 5,
+    "preferred_first_pass_length": "约5000字",
+    "notes_style": "concise_cn"
+  },
+  "negative_patterns": [
+    "为了氛围而把办公室、住宅、机构强行设置在明显不合理的地点",
+    "用专有名词硬贴克系标签而不解释其在故事中的因果位置",
+    "把怪物出场写成直接报菜名式揭示",
+    "只靠阴森布景支撑恐怖，而缺少现实事务入口"
+  ],
+  "memory_update_policy": {
+    "mode": "manual_confirmation",
+    "rule": "候选记忆先进入 pending_updates.md，用户确认后再并入正式配置"
+  }
+}

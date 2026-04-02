@@ -1,0 +1,19 @@
+{
+  "config_version": 1,
+  "preferred_engine": "qdrant_fastembed",
+  "runtime_engine": "auto",
+  "fallback_engine": "keyword",
+  "card_first": true,
+  "chunk_second": true,
+  "default_card_limit": 4,
+  "default_chunk_limit": 2,
+  "vector_backend": {
+    "collection_name": "writer_kb",
+    "local_path": "kb/index/qdrant_local",
+    "enable_when_available": true
+  },
+  "prompt_budget": {
+    "card_summary_chars": 900,
+    "chunk_excerpt_chars": 700
+  }
+}
